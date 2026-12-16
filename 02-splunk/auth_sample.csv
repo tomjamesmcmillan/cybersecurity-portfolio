@@ -1,0 +1,6 @@
+timestamp,src_ip,user,action
+2026-12-16T12:00:00Z,192.0.2.10,lab-user,failed
+2026-12-16T12:00:10Z,192.0.2.10,lab-user,failed
+2026-12-16T12:00:20Z,192.0.2.10,lab-user,failed
+2026-12-16T12:01:00Z,192.0.2.10,lab-user,success
+2026-12-16T12:04:00Z,198.51.100.20,lab-user2,success
